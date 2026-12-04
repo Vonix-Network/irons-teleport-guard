@@ -55,7 +55,7 @@ jobs:
           unzip -p "${jar_file}" META-INF/mods.toml > /tmp/mods.toml
           grep -Fq 'modId = "irons_teleport_guard"' /tmp/mods.toml
           grep -Fq 'version = "1.0.0"' /tmp/mods.toml
-          grep -Fq 'displayTest = "IGNORE_SERVER_VERSION"' /tmp/mods.toml
+          python -c 'import tomllib; d = tomllib.load(open("/tmp/mods.toml", "rb")); assert "displayTest" not in d; assert d["mods"][0]["displayTest"] == "IGNORE_SERVER_VERSION"'
           grep -Fq 'side = "SERVER"' /tmp/mods.toml
           unzip -l "${jar_file}" > /tmp/jar-list.txt
           grep -Fq 'mixins.irons_teleport_guard.json' /tmp/jar-list.txt
