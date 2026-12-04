@@ -1,13 +1,13 @@
 modLoader = "javafml"
 loaderVersion = "${loader_version_range}"
 license = "${mod_license}"
-displayTest = "IGNORE_ALL_VERSION"
 
 [[mods]]
 modId = "${mod_id}"
 version = "${mod_version}"
 displayName = "${mod_name}"
 authors = "${mod_authors}"
+displayTest = "IGNORE_SERVER_VERSION"
 description = '''Server-side-only guard for the Iron's Spellbooks ${irons_spellbooks_version} TeleportSpell crash.
 
 If incompatible additional cast data reaches TeleportSpell, the guard discards that cast instead of allowing a ClassCastException to kill the server tick loop. Valid TeleportData and legitimate teleports remain unchanged. Clients do not install this mod.'''
