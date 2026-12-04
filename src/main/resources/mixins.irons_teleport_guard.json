@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "minVersion": "0.8.5",
+  "package": "network.vonix.ironsteleportguard.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "plugin": "network.vonix.ironsteleportguard.IronTeleportGuardMixinPlugin",
+  "mixins": [
+    "TeleportSpellGuardMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
